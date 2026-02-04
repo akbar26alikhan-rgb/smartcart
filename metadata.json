@@ -1,0 +1,7 @@
+{
+  "name": "SmartCart - Grocery Manager",
+  "description": "A minimalist, high-contrast grocery list manager featuring smart AI item parsing, voice input, and offline-first persistence.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
